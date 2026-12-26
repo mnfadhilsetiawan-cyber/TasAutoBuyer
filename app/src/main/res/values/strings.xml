@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TAS AUTO BUYER</string>
+    <string name="accessibility_service_label">TAS Auto Buyer Control</string>
+    <string name="accessibility_service_desc">Menjalankan gestur otomatis dan membaca status antarmuka pada game The Airline Simulator sesuai kalibrasi pengguna.</string>
+</resources>
